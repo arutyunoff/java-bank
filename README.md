@@ -1,5 +1,16 @@
 # java-bank
 
+## ДЗ 12. Java IO Files
+
+```sh
+cd io-files
+mvn compile
+java -cp target/classes iofiles.PathValidator
+java -cp target/classes iofiles.NoteLogger
+java -cp target/classes iofiles.EncodingConverter
+java -cp target/classes iofiles.StreamingLogFilter
+```
+
 ## ДЗ 11. Паттерны проектирования
 
 ```sh
