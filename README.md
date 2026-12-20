@@ -1,5 +1,16 @@
 # java-bank
 
+## ДЗ 13. Java IO HTTP
+
+```sh
+cd io-http
+mvn compile
+java -cp target/classes iohttp.TcpPingClient
+java -cp target/classes iohttp.SimpleHttpFetcher
+java -cp target/classes iohttp.HttpFileDownloader
+java -cp target/classes iohttp.EndpointHealthChecker
+```
+
 ## ДЗ 12. Java IO Files
 
 ```sh
